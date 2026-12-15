@@ -1,1 +1,1 @@
-concept of github
+concept of GitHub and git 
